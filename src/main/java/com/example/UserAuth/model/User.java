@@ -7,7 +7,7 @@ import lombok.NoArgsConstructor;
 import java.util.Set;
 
 @Entity
-@Table(name = "users", schema = "public")
+@Table(name = "users", schema = "userauth_db")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor

@@ -5,7 +5,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table(name = "roles", schema = "public")
+@Table(name = "roles", schema = "userauth_db")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
